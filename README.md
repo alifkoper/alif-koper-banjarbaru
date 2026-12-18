@@ -24,4 +24,3 @@ Katalog web statis untuk **ALIF KOPER BANJARBARU** terhubung ke GitHub Pages dan
 ## Catatan Admin & PIN
 - Perubahan lewat Panel Admin (**Log in**) yang memakai pratinjau lokal atau **Ganti PIN** tersimpan di `localStorage` browser perangkat tersebut, bukan otomatis mengubah file di GitHub.
 - Untuk mengubah PIN bawaan di semua perangkat, edit konstanta PIN di `<script>` pada `index.html` lalu *commit* ulang.
-- 
