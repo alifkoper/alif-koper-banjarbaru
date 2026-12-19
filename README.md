@@ -9,8 +9,9 @@ Katalog web statis untuk **ALIF KOPER BANJARBARU** terhubung ke GitHub Pages dan
 - **Pengiriman & Pembayaran:** Pengambilan langsung ke lokasi, atau pengiriman langsung / COD untuk wilayah **Banjarbaru, Martapura, dan Banjarmasin** (ongkir sesuai jarak).
 
 ## Struktur & Versi
-- `index.html` — Rilis aktif **v1.4** (sinkronisasi CSV Google Sheet *live*, stok per warna via `warna_habis`, tombol **Log in** di *header*, pratinjau/ganti foto & salin baris TSV `A:I`, serta fitur **Ganti PIN Admin** di `localStorage` perangkat).
-- Cadangan **v1.3** — Disimpan terpisah (misalnya di *branch* atau folder cadangan) sebelum rilis **v1.4**.
+- Penyesuaian format tautan foto Google Drive ke endpoint thumbnail?id=...&sz=w800 untuk Hijau Mint dan Navy pada k-fr-20.
+- Pembaruan konverter otomatis Drive→URL di Panel Admin agar langsung menghasilkan URL format thumbnail sz=w800.
+- Menjaga struktur data tetap 9 kolom (A–I) tanpa menambah kolom baru.
 
 ## Produk & Varian
 - **Koper Fiber & Polypropylene:** Ukuran Kabin `18" - 20"`, Sedang `22" - 24"`, dan Besar `28"` (18 warna).
