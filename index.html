@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="version" content="1.4.1" />
+  <title>ALIF KOPER BANJARBARU — Katalog Koper &amp; Perlengkapan Travel (v1.4.1)</title>
+  <meta name="description" content="Katalog koper Fiber dan Polypropylene ukuran 18&quot; hingga 28&quot; serta pelindung koper transparan di Banjarbaru. Pesan langsung via WhatsApp." />
+
+  <!-- Font Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#0b1120',
+              900: '#111b36',
+              800: '#1e293b',
+            },
+            amberbrand: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --fs-h1: 28px;
+      --fs-h1-desktop: 36px;
+      --fs-h2: 22px;
+      --fs-h3: 16px;
+      --fs-price: 18px;
+      --fs-body: 14px;
+      --fs-label: 12px;
+      --fs-btn: 14px;
+
+      --container-mobile: 480px;
+      --container-desktop: 1120px;
+      --radius-card: 16px;
+      --radius-control: 12px;
+      --pad-card: 16px;
+      --h-control: 48px;
+      --h-chip: 36px;
+      --h-map: 220px;
+      --h-preview: 180px;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: var(--fs-body);
+      line-height: 1.55;
+      background-color: #0b1120;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    .uniform-container {
+      width: 100%;
+      max-width: var(--container-mobile);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .uniform-container {
+        max-width: var(--container-desktop);
+      }
+    }
+
+    .uniform-h1 {
+      font-size: var(--fs-h1);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    @media (min-width: 768px) {
+      .uniform-h1 {
+        font-size: var(--fs-h1-desktop);
+      }
+    }
+
+    .uniform-h2 {
+      font-size: var(--fs-h2);
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .uniform-h3 {
+      font-size: var(--fs-h3);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .uniform-price {
+      font-size: var(--fs-price);
+      font-weight: 800;
+      color: #d97706;
+    }
+
+    .uniform-body {
+      font-size: var(--fs-body);
+      line-height: 1.55;
+    }
+
+    .uniform-label {
+      font-size: var(--fs-label);
+      font-weight: 600;
+    }
+
+    .uniform-btn {
+      font-size: var(--fs-btn);
+      font-weight: 700;
+      min-height: var(--h-control);
+      border-radius: var(--radius-control);
+    }
+
+    .uniform-input {
+      font-size: var(--fs-body);
+      min-height: var(--h-control);
+      border-radius: var(--radius-control);
+    }
+
+    .uniform-card {
+      border-radius: var(--radius-card);
+      padding: var(--pad-card);
+    }
+
+    .uniform-chip {
+      font-size: var(--fs-label);
+      font-weight: 600;
+      min-height: var(--h-chip);
+      padding: 8px 14px;
+    }
+
+    .uniform-map-box {
+      border-radius: var(--radius-card);
+      overflow: hidden;
+    }
+
+    .uniform-map-frame {
+      height: var(--h-map);
+    }
+
+    .uniform-preview {
+      height: var(--h-preview);
+      border-radius: var(--radius-control);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .amber-glow {
+      box-shadow: 0 10px 30px -6px rgba(245, 158, 11, 0.35);
+    }
+
+    .wa-glow {
+      box-shadow: 0 10px 24px -4px rgba(16, 185, 129, 0.42);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#f59e0b] selection:text-[#0b1120]">
+
+  <!-- 1. STICKY TOP HEADER -->
+  <header class="sticky top-0 z-40 bg-[#0b1120]/95 backdrop-blur-md border-b border-white/10">
+    <div class="uniform-container h-[72px] flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none min-w-0">
+        <div class="w-10 h-10 rounded-[12px] bg-[#f59e0b] flex items-center justify-center shrink-0 shadow-md group-hover:scale-[1.03] transition-transform">
+          <svg class="w-5 h-5 text-[#0b1120]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="7" width="12" height="13" rx="2"></rect>
+            <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"></path>
+            <line x1="9" y1="11" x2="9" y2="17"></line>
+            <line x1="15" y1="11" x2="15" y2="17"></line>
+          </svg>
+        </div>
+        <div class="leading-tight truncate">
+          <div class="text-sm font-extrabold tracking-wide text-white truncate">ALIF KOPER</div>
+          <div class="text-[11px] font-bold tracking-wider text-[#f59e0b] uppercase truncate">BANJARBARU</div>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a
+          href="#katalog"
+          class="inline-flex items-center gap-1.5 uniform-chip rounded-full bg-[#111b36] hover:bg-[#1e293b] border border-[#1e293b] text-white transition-colors shrink-0"
+        >
+          <svg class="w-4 h-4 text-[#f59e0b]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+          <span>Katalog</span>
+        </a>
+        <button
+          id="openAdminBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 uniform-chip rounded-full bg-[#111b36] hover:bg-[#1e293b] border border-[#1e293b] text-white hover:text-[#f59e0b] transition-colors shrink-0 cursor-pointer"
+          title="Log in Panel Admin"
+        >
+          <svg class="w-4 h-4 text-[#f59e0b]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>Log in</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Indikator Mode Pratinjau Sementara -->
+  <div id="previewBanner" class="hidden bg-[#f59e0b] text-[#0b1120] px-4 py-2.5 text-center uniform-label sticky top-[72px] z-30 shadow-md">
+    <div class="uniform-container flex flex-wrap items-center justify-center gap-3">
+      <span>Mode Pratinjau Sementara aktif — perubahan ini hanya tampil di browser Anda.</span>
+      <button id="bannerResetBtn" type="button" class="underline font-extrabold hover:opacity-80 cursor-pointer">
+        Reset ke Data Google Sheet
+      </button>
+    </div>
+  </div>
+
+  <!-- 2. HERO SECTION -->
+  <section id="top" class="bg-[#0b1120] pt-8 pb-10">
+    <div class="uniform-container text-center flex flex-col gap-4">
+      <h1 class="uniform-h1 tracking-tight text-white">
+        ALIF KOPER BANJARBARU
+      </h1>
+
+      <p class="uniform-body text-slate-300 max-w-2xl mx-auto">
+        Menyediakan koper bahan fiber dan polypropylene. Ukuran kabin 18"-20", sedang 22"-24", besar 28 dan pelindung koper transparan. Melayani pengambilan langsung dilokasi atau pengiriman cepat / COD wilayah Banjarbaru, Martapura, Banjarmasin (ongkir sesuai jarak).
+      </p>
+
+      <div>
+        <a
+          href="#katalog"
+          class="uniform-btn w-full px-6 bg-[#f59e0b] hover:bg-amber-400 active:scale-[0.99] text-[#0b1120] inline-flex items-center justify-center gap-2.5 amber-glow transition-all"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+          <span>Cek Katalog</span>
+        </a>
+      </div>
+
+      <!-- Blok Informasi Toko di dalam Hero -->
+      <div class="uniform-card bg-[#111b36] border border-[#1e293b] text-left shadow-lg flex flex-col gap-4">
+        <h2 class="uniform-h2 tracking-tight uppercase text-white text-center sm:text-left">
+          ALIF KOPER BANJARBARU
+        </h2>
+
+        <div class="flex flex-col gap-4">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-full bg-[#0b1120] border border-[#1e293b] flex items-center justify-center shrink-0 text-[#f59e0b]">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <div class="uniform-label text-slate-400">Alamat Lengkap</div>
+              <p id="storeAddress" class="mt-0.5 uniform-body text-white font-semibold">
+                Jl. Rosella Asri 31, Loktabat Sel., Kec. Banjarbaru Selatan, Kota Banjarbaru, Kalimantan Selatan 70714
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-full bg-[#0b1120] border border-[#1e293b] flex items-center justify-center shrink-0 text-[#10b981]">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 7 12 12 15.5 14"></polyline>
+              </svg>
+            </div>
+            <div>
+              <div class="uniform-label text-slate-400">Jam Operasional</div>
+              <p class="mt-0.5 uniform-body text-white font-semibold">
+                Setiap Hari • Pukul 06.00 – 23.00 WITA
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-full bg-[#0b1120] border border-[#1e293b] flex items-center justify-center shrink-0 text-sky-400">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="uniform-label text-slate-400">WhatsApp &amp; Media Sosial</div>
+              <div class="mt-0.5 uniform-body text-white font-bold tracking-wide">0896-5248-8295</div>
+              <div class="mt-1.5 flex flex-col items-start gap-1.5 uniform-label">
+                <a
+                  href="https://wa.me/6289652488295"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 text-[#10b981] hover:text-emerald-300 transition"
+                >
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.46-8.42z"/>
+                  </svg>
+                  <span>WhatsApp Langsung</span>
+                </a>
+                <a
+                  href="https://www.facebook.com/search/top?q=Alif%20Koper%20Banjarbaru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-sky-400 hover:text-sky-300 transition"
+                >
+                  Halaman Facebook
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Jl.+Rosella+Asri+31,+Loktabat+Sel.,+Banjarbaru+Selatan,+Kota+Banjarbaru,+Kalimantan+Selatan+70714"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="uniform-btn w-full px-6 bg-[#f59e0b] hover:bg-amber-400 text-[#0b1120] flex items-center justify-center gap-2.5 amber-glow transition"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+            </svg>
+            <span>Buka Petunjuk Arah Google Maps</span>
+          </a>
+
+          <button
+            id="copyAddressBtn"
+            type="button"
+            class="uniform-btn w-full px-6 bg-[#0b1120] hover:bg-[#1e293b] border border-[#1e293b] text-white flex items-center justify-center gap-2.5 transition cursor-pointer"
+          >
+            <svg class="w-5 h-5 text-[#f59e0b]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copyAddressText">Salin Alamat</span>
+          </button>
+        </div>
+
+        <div class="uniform-map-box bg-[#0b1120] border border-[#1e293b] shadow-xl">
+          <div class="uniform-map-frame relative w-full bg-slate-200">
+            <iframe
+              title="Peta Lokasi Alif Koper Banjarbaru"
+              src="https://maps.google.com/maps?q=Jl.%20Rosella%20Asri%2031,%20Loktabat%20Selatan,%20Banjarbaru%20Selatan&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <div class="px-4 py-3 flex flex-wrap items-center justify-between gap-2 bg-[#0b1120] border-t border-[#1e293b]">
+            <div class="uniform-label">
+              <span class="text-slate-400">Patokan: </span>
+              <strong class="text-white font-bold">Loktabat Selatan, Banjarbaru Selatan</strong>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Jl.+Rosella+Asri+31,+Loktabat+Sel.,+Banjarbaru+Selatan,+Kota+Banjarbaru,+Kalimantan+Selatan+70714"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="uniform-label text-[#f59e0b] hover:text-amber-300 inline-flex items-center gap-1 transition"
+            >
+              <span>Perbesar Peta</span>
+              <span aria-hidden="true">-&gt;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CATALOG SECTION -->
+  <main id="katalog" class="bg-[#f4f6fa] text-[#111b36] py-10">
+    <div class="uniform-container flex flex-col gap-4">
+      <div>
+        <h2 class="uniform-h2 tracking-tight text-[#111b36]">Katalog Koper</h2>
+        <p class="mt-1 uniform-body text-slate-600">
+          Pilih ukuran dan warna, lalu tekan Pesan via WhatsApp.
+        </p>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="relative">
+        <svg class="w-5 h-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Cari ukuran 18, 20, 22, 24, 28, sarung, atau warna..."
+          class="uniform-input w-full pl-12 pr-10 py-2.5 bg-white border border-slate-200 text-[#111b36] placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b] transition"
+        />
+        <button
+          id="clearSearchBtn"
+          type="button"
+          aria-label="Hapus pencarian"
+          class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1 rounded-full cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Horizontal Filter Chips -->
+      <div id="filterChips" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button type="button" data-filter="all" class="filter-chip uniform-chip rounded-full whitespace-nowrap border transition bg-[#0b1120] text-white border-[#0b1120] cursor-pointer">
+          Semua Produk
+        </button>
+        <button type="button" data-filter="kabin" class="filter-chip uniform-chip rounded-full whitespace-nowrap border transition bg-white text-slate-700 border-slate-200 hover:border-slate-300 cursor-pointer">
+          Koper Kabin
+        </button>
+        <button type="button" data-filter="sedang" class="filter-chip uniform-chip rounded-full whitespace-nowrap border transition bg-white text-slate-700 border-slate-200 hover:border-slate-300 cursor-pointer">
+          Koper Sedang
+        </button>
+        <button type="button" data-filter="besar" class="filter-chip uniform-chip rounded-full whitespace-nowrap border transition bg-white text-slate-700 border-slate-200 hover:border-slate-300 cursor-pointer">
+          Koper Besar
+        </button>
+        <button type="button" data-filter="pelindung" class="filter-chip uniform-chip rounded-full whitespace-nowrap border transition bg-white text-slate-700 border-slate-200 hover:border-slate-300 cursor-pointer">
+          Sarung Koper
+        </button>
+      </div>
+
+      <!-- Result Counter -->
+      <div class="flex items-center justify-between uniform-label text-slate-500">
+        <span id="resultCount">Memuat katalog...</span>
+        <button id="resetFiltersBtn" type="button" class="hidden font-semibold text-amber-600 hover:text-amber-700 cursor-pointer">
+          Reset filter
+        </button>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="catalogList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 items-stretch"></div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden uniform-card bg-white border border-slate-200 text-center">
+        <div class="uniform-h3 text-[#111b36]">Produk tidak ditemukan</div>
+        <p class="mt-1.5 uniform-body text-slate-500">
+          Coba kata kunci lain seperti <span class="font-semibold">18</span>, <span class="font-semibold">22</span>, <span class="font-semibold">fiber</span>, <span class="font-semibold">polypropylene</span>, <span class="font-semibold">lilac</span>, atau <span class="font-semibold">sarung</span>.
+        </p>
+        <button
+          id="emptyResetBtn"
+          type="button"
+          class="uniform-btn mt-4 px-5 bg-[#f59e0b] hover:bg-amber-400 text-[#0b1120] transition cursor-pointer"
+        >
+          Tampilkan Semua Produk
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- 4. FOOTER -->
+  <footer id="lokasi" class="bg-[#0b1120] text-white pt-8 pb-24 border-t border-white/10">
+    <div class="uniform-container text-center space-y-1.5 text-slate-400 uniform-label">
+      <div class="text-white font-bold tracking-wide uppercase">ALIF KOPER BANJARBARU</div>
+      <div>Jl. Rosella Asri 31, Loktabat Sel., Banjarbaru Selatan</div>
+      <div>Buka Pukul 06.00 – 23.00 WITA</div>
+      <div class="pt-2 flex items-center justify-center gap-2">
+        <span class="inline-block px-2 py-0.5 rounded bg-[#111b36] border border-[#1e293b] text-slate-400">v1.4.1</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 5. FLOATING BOTTOM-RIGHT WHATSAPP BUTTON -->
+  <a
+    href="https://wa.me/6289652488295?text=Halo%20Alif%20Koper%20Banjarbaru%2C%20saya%20ingin%20tanya%20stok%20koper."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="uniform-btn fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 px-5 rounded-full bg-[#10b981] hover:bg-emerald-400 active:scale-[0.97] text-white wa-glow transition-all"
+    aria-label="Tanya Stok WhatsApp"
+  >
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.46-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span>Tanya Stok WA</span>
+  </a>
+
+  <!-- 6. MODAL LOGIN PIN ADMIN -->
+  <div id="adminPinModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-sm uniform-card bg-[#111b36] border border-[#1e293b] text-white shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-[#f59e0b]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <h3 class="uniform-h3">Akses Panel Admin</h3>
+        </div>
+        <button id="closePinModalBtn" type="button" class="text-slate-400 hover:text-white p-1 cursor-pointer" aria-label="Tutup">✕</button>
+      </div>
+
+      <p id="adminPinDesc" class="uniform-label text-slate-300 font-normal">Masukkan PIN pemilik untuk membuka Panel Admin.</p>
+
+      <input
+        id="adminPinInput"
+        type="password"
+        inputmode="numeric"
+        maxlength="12"
+        placeholder="Masukkan PIN..."
+        class="uniform-input w-full px-4 bg-[#0b1120] border border-[#1e293b] text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500/50 focus:border-[#f59e0b]"
+      />
+      <div id="adminPinError" class="hidden uniform-label text-rose-400">PIN salah. Silakan coba lagi.</div>
+
+      <div class="flex gap-3">
+        <button id="cancelPinBtn" type="button" class="uniform-btn flex-1 bg-[#0b1120] hover:bg-[#1e293b] border border-[#1e293b] text-slate-200 transition cursor-pointer">
+          Batal
+        </button>
+        <button id="submitPinBtn" type="button" class="uniform-btn flex-1 bg-[#f59e0b] hover:bg-amber-400 text-[#0b1120] transition cursor-pointer">
+          Masuk
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. MODAL PANEL ADMIN (v1.4.1) -->
+  <div id="adminPanelModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-2xl max-h-[92vh] overflow-y-auto uniform-card bg-white text-[#111b36] border border-slate-200 shadow-2xl space-y-4">
+      <div class="flex items-start justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <div class="inline-flex items-center gap-2">
+            <h3 class="uniform-h3 text-[#0b1120]">Panel Admin — Ubah Katalog</h3>
+            <span class="uniform-label px-2 py-0.5 rounded bg-amber-100 text-amber-800">v1.4.1</span>
+          </div>
+          <p class="uniform-label text-slate-500 font-normal mt-0.5">
+            Ubah data untuk <strong>pratinjau sementara</strong> di browser Anda, lalu klik <strong>Salin Baris TSV untuk Google Sheet</strong> agar perubahan tampil ke semua pelanggan (tetap 9 kolom A–I).
+          </p>
+        </div>
+        <button id="closeAdminPanelBtn" type="button" class="text-slate-400 hover:text-slate-700 p-1 text-lg leading-none cursor-pointer" aria-label="Tutup Panel">✕</button>
+      </div>
+
+      <!-- KARTU GANTI PIN ADMIN -->
+      <section id="gantiPinCard" class="p-4 rounded-[14px] bg-[#0b1120] text-white border border-[#1e293b] space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h4 class="uniform-h3 text-[#f59e0b]">Ganti PIN Admin</h4>
+            <p class="uniform-label text-slate-300 font-normal">
+              PIN baru disimpan di <code>localStorage</code> dan berlaku <strong>per browser/perangkat</strong> saja.
+            </p>
+          </div>
+          <span id="adminPinStatusBadge" class="uniform-label px-2.5 py-1 rounded-full bg-[#111b36] border border-[#1e293b] text-slate-200 shrink-0">
+            Default
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label for="adminOldPinInput" class="block uniform-label text-slate-300 mb-1">PIN Lama</label>
+            <input
+              id="adminOldPinInput"
+              type="password"
+              inputmode="numeric"
+              maxlength="12"
+              placeholder="PIN lama"
+              class="uniform-input w-full px-3 bg-[#111b36] border border-[#1e293b] text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+            />
+          </div>
+          <div>
+            <label for="adminNewPinInput" class="block uniform-label text-slate-300 mb-1">PIN Baru</label>
+            <input
+              id="adminNewPinInput"
+              type="password"
+              inputmode="numeric"
+              maxlength="12"
+              placeholder="Min. 4 digit"
+              class="uniform-input w-full px-3 bg-[#111b36] border border-[#1e293b] text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+            />
+          </div>
+          <div>
+            <label for="adminConfirmPinInput" class="block uniform-label text-slate-300 mb-1">Konfirmasi PIN Baru</label>
+            <input
+              id="adminConfirmPinInput"
+              type="password"
+              inputmode="numeric"
+              maxlength="12"
+              placeholder="Ulangi PIN baru"
+              class="uniform-input w-full px-3 bg-[#111b36] border border-[#1e293b] text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+            />
+          </div>
+        </div>
+
+        <div id="adminPinChangeFeedback" class="hidden uniform-label rounded-[10px] px-3 py-2"></div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <button
+            id="adminSavePinBtn"
+            type="button"
+            class="uniform-btn flex-1 px-4 bg-[#f59e0b] hover:bg-amber-400 text-[#0b1120] transition cursor-pointer"
+          >
+            Simpan PIN Baru
+          </button>
+          <button
+            id="adminResetPinBtn"
+            type="button"
+            class="uniform-btn px-4 bg-[#111b36] hover:bg-[#1e293b] border border-[#1e293b] text-slate-200 transition cursor-pointer"
+          >
+            Reset PIN ke Default
+          </button>
+        </div>
+      </section>
+
+      <!-- Pilih Produk -->
+      <div>
+        <label for="adminProductSelect" class="block uniform-label text-slate-700 mb-1.5">Pilih Produk</label>
+        <select
+          id="adminProductSelect"
+          class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+        ></select>
+      </div>
+
+      <!-- Grid Nama & Harga -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="adminNamaInput" class="block uniform-label text-slate-700 mb-1.5">Nama Produk</label>
+          <input
+            id="adminNamaInput"
+            type="text"
+            class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+          />
+        </div>
+        <div>
+          <label for="adminHargaInput" class="block uniform-label text-slate-700 mb-1.5">Harga (Angka saja)</label>
+          <input
+            id="adminHargaInput"
+            type="number"
+            min="0"
+            step="1000"
+            class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+          />
+        </div>
+      </div>
+
+      <!-- Grid Kategori & Material -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="adminKategoriInput" class="block uniform-label text-slate-700 mb-1.5">Kategori</label>
+          <input
+            id="adminKategoriInput"
+            type="text"
+            class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+          />
+        </div>
+        <div>
+          <label for="adminMaterialInput" class="block uniform-label text-slate-700 mb-1.5">Material</label>
+          <input
+            id="adminMaterialInput"
+            type="text"
+            class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+          />
+        </div>
+      </div>
+
+      <!-- Status Stok & Daftar Warna -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="adminStatusSelect" class="block uniform-label text-slate-700 mb-1.5">Status Stok Baris</label>
+          <select
+            id="adminStatusSelect"
+            class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+          >
+            <option value="Ready Stok">Ready Stok</option>
+            <option value="Habis">Habis</option>
+          </select>
+        </div>
+        <div>
+          <label for="adminWarnaInput" class="block uniform-label text-slate-700 mb-1.5">Daftar Warna (pisahkan dengan <code>;</code>)</label>
+          <input
+            id="adminWarnaInput"
+            type="text"
+            class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+          />
+        </div>
+      </div>
+
+      <!-- Editor Foto per Warna (Kolom H: foto_url) -->
+      <section class="p-4 rounded-[12px] bg-[#f4f6fa] border border-slate-200 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h4 class="uniform-label text-[#0b1120] font-bold">Foto Produk per Warna (Kolom H: <code>foto_url</code>)</h4>
+            <p class="uniform-label text-slate-500 font-normal">
+              Pilih warna lalu masukkan URL gambar (atau klik <em>Drive→URL</em>). Jika warna belum punya foto, web otomatis menampilkan ilustrasi koper berwarna.
+            </p>
+          </div>
+          <span id="adminFotoCountBadge" class="uniform-label px-2 py-0.5 rounded bg-white border border-slate-300 text-slate-600">0 foto</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <div>
+            <label for="adminFotoColorTarget" class="block uniform-label text-slate-600 mb-1">Target Warna</label>
+            <select
+              id="adminFotoColorTarget"
+              class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+            ></select>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="adminFotoColorUrlInput" class="block uniform-label text-slate-600 mb-1">URL Foto untuk Warna Terpilih</label>
+            <div class="flex gap-2">
+              <input
+                id="adminFotoColorUrlInput"
+                type="url"
+                placeholder="https://... atau link share Google Drive"
+                class="uniform-input flex-1 min-w-0 px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+              />
+              <button
+                id="adminConvertDriveBtn"
+                type="button"
+                class="uniform-btn px-3 bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 shrink-0 transition cursor-pointer"
+                title="Ubah link share Google Drive menjadi link gambar langsung"
+              >
+                Drive→URL
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            id="adminSetColorFotoBtn"
+            type="button"
+            class="uniform-chip rounded-[10px] bg-[#0b1120] hover:bg-[#1e293b] text-white transition cursor-pointer"
+          >
+            Simpan ke Mapping Warna
+          </button>
+          <button
+            id="adminRemoveColorFotoBtn"
+            type="button"
+            class="uniform-chip rounded-[10px] bg-white hover:bg-rose-50 border border-slate-300 text-rose-600 transition cursor-pointer"
+          >
+            Hapus Foto Warna Ini
+          </button>
+          <label class="uniform-chip inline-flex items-center gap-2 rounded-[10px] bg-white hover:bg-slate-50 border border-slate-300 text-[#111b36] cursor-pointer transition">
+            <span>Pilih File Lokal (Pratinjau)</span>
+            <input id="adminLocalFileInput" type="file" accept="image/*" class="hidden" />
+          </label>
+        </div>
+
+        <div id="adminLocalFileWarning" class="hidden uniform-label text-amber-800 bg-amber-100 border border-amber-300 rounded-[8px] px-2.5 py-1.5">
+          Pratinjau lokal aktif (<code>blob:</code>/<code>data:</code>). Link lokal tidak akan ikut tersalin ke Google Sheet—unggah foto ke GitHub/Google Drive lalu masukkan URL publiknya.
+        </div>
+
+        <div>
+          <label for="adminFotoInput" class="block uniform-label text-slate-600 mb-1">
+            Isi Kolom H (<code>foto_url</code>) — Format: <code>Warna=URL; Warna2=URL2; Default=URL</code>
+          </label>
+          <input
+            id="adminFotoInput"
+            type="text"
+            placeholder="Contoh: Hitam=https://.../hitam.jpg; Lilac=https://.../lilac.jpg"
+            class="uniform-input w-full px-3 bg-white border border-slate-300 text-[#111b36] focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-[#f59e0b]"
+          />
+        </div>
+
+        <div class="flex items-center gap-4 pt-1">
+          <div id="adminFotoPreview" class="w-20 h-20 rounded-[10px] bg-white border border-slate-200 flex items-center justify-center overflow-hidden shrink-0"></div>
+          <div class="uniform-label text-slate-600 font-normal flex-1">
+            <strong class="text-[#111b36] block">Pratinjau Live</strong>
+            <span id="adminFotoPreviewLabel">Menampilkan warna Default / ilustrasi koper.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Checklist Warna Habis -->
+      <div>
+        <div class="flex items-center justify-between mb-2">
+          <span class="uniform-label text-slate-700">Centang Warna yang Sedang <strong>Habis</strong> (<code>warna_habis</code>)</span>
+          <button id="adminClearHabisBtn" type="button" class="uniform-label text-emerald-700 hover:underline cursor-pointer">
+            Semua Ready
+          </button>
+        </div>
+        <div id="adminWarnaHabisGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+      </div>
+
+      <div class="p-3 rounded-[12px] bg-amber-50 border border-amber-200 uniform-label text-amber-900 font-normal">
+        <strong>Catatan:</strong> Tombol <em>Terapkan Sementara</em> hanya mengubah tampilan di browser Anda saat ini untuk pratinjau. Agar perubahan selalu tampil di HP semua pelanggan, klik <em>Salin Baris TSV untuk Google Sheet</em> lalu <strong>Paste</strong> ke baris produk di Google Sheet (tetap 9 kolom A–I).
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <button
+          id="adminApplyTempBtn"
+          type="button"
+          class="uniform-btn flex-1 px-4 bg-[#f59e0b] hover:bg-amber-400 text-[#0b1120] transition cursor-pointer"
+        >
+          Terapkan Sementara
+        </button>
+        <button
+          id="adminCopyTsvBtn"
+          type="button"
+          class="uniform-btn flex-1 px-4 bg-[#0b1120] hover:bg-[#1e293b] text-white transition cursor-pointer"
+        >
+          Salin Baris TSV untuk Google Sheet
+        </button>
+        <button
+          id="adminResetLiveBtn"
+          type="button"
+          class="uniform-btn px-4 bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-700 transition cursor-pointer"
+        >
+          Reset Live
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="uniform-label fixed top-20 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 -translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-full bg-[#111b36] border border-amber-400/60 text-white shadow-xl text-center"
+  >
+    Alamat berhasil disalin!
+  </div>
+
+  <script>
+    const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vT_hnoGxezHVsJSuLzGo-8--cMAmyO58qesm2OHEILRUuqz_Xj-xVz7Hc0XsHwjdNYuuepJ6HiqaPFk/pub?gid=0&single=true&output=csv";
+    const WHATSAPP_NUMBER = "6289652488295";
+    const DEFAULT_ADMIN_PIN = "1234";
+    const ADMIN_PIN_STORAGE_KEY = "alif_koper_admin_pin";
+
+    (function () {
+      'use strict';
+
+      const COLOR_MAP = {
+        'Hitam': '#1e293b',
+        'Hijau Mint': '#5eead4',
+        'Hijau Army': '#4b5548',
+        'Hijau Tua': '#14532d',
+        'Hijau Daun': '#16a34a',
+        'Biru Metalik': '#2563eb',
+        'Sky Blue': '#38bdf8',
+        'Lilac': '#c4b5fd',
+        'Navy': '#1e3a8a',
+        'Abu Tua': '#475569',
+        'Abu Muda': '#cbd5e1',
+        'Rose Gold': '#e2a39b',
+        'Silver': '#94a3b8',
+        'Merah': '#dc2626',
+        'Pink': '#ec4899',
+        'Peach': '#fdba74',
+        'Gold': '#eab308',
+        'Kuning': '#facc15',
+        'Transparan': '#bae6fd',
+      };
+
+      const ALL_18_COLORS = [
+        'Hitam', 'Hijau Mint', 'Hijau Army', 'Hijau Tua', 'Hijau Daun',
+        'Biru Metalik', 'Sky Blue', 'Lilac', 'Navy', 'Abu Tua', 'Abu Muda',
+        'Rose Gold', 'Silver', 'Merah', 'Pink', 'Peach', 'Gold', 'Kuning',
+      ];
+
+      const FALLBACK_PRODUCTS = [
+        { id: 'k-fr-18', nama: 'Koper Fiber Kabin 18"', kategori: 'Koper Kabin', material: 'Fiber', harga: 300000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: 'Merah; Pink; Peach; Gold; Kuning' },
+        { id: 'k-fr-20', nama: 'Koper Fiber Kabin 20"', kategori: 'Koper Kabin', material: 'Fiber', harga: 320000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-fr-22', nama: 'Koper Fiber Sedang 22"', kategori: 'Koper Sedang', material: 'Fiber', harga: 330000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-fr-24', nama: 'Koper Fiber Sedang 24"', kategori: 'Koper Sedang', material: 'Fiber', harga: 340000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-fr-28', nama: 'Koper Fiber Besar 28"', kategori: 'Koper Besar', material: 'Fiber', harga: 570000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-pp-18', nama: 'Koper Polypropylene Kabin 18"', kategori: 'Koper Kabin', material: 'Polypropylene', harga: 550000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-pp-20', nama: 'Koper Polypropylene Kabin 20"', kategori: 'Koper Kabin', material: 'Polypropylene', harga: 570000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-pp-22', nama: 'Koper Polypropylene Sedang 22"', kategori: 'Koper Sedang', material: 'Polypropylene', harga: 650000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-pp-24', nama: 'Koper Polypropylene Sedang 24"', kategori: 'Koper Sedang', material: 'Polypropylene', harga: 690000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'k-pp-28', nama: 'Koper Polypropylene Besar 28"', kategori: 'Koper Besar', material: 'Polypropylene', harga: 970000, status_stok: 'Ready Stok', warna: ALL_18_COLORS, foto_url: '', warna_habis: '' },
+        { id: 'sarung-koper-18-28', nama: 'Pelindung / Sarung Koper 18" - 28"', kategori: 'Sarung Koper', material: 'Plastik Transparan', harga: 70000, status_stok: 'Ready Stok', warna: ['Transparan'], foto_url: '', warna_habis: '' },
+      ];
+
+      let products = [];
+      let activeFilter = 'all';
+      let searchQuery = '';
+      let localPreviewObjectUrl = '';
+      let toastTimer = null;
+      const selectedColors = {};
+
+      const catalogListEl = document.getElementById('catalogList');
+      const emptyStateEl = document.getElementById('emptyState');
+      const resultCountEl = document.getElementById('resultCount');
+      const searchInputEl = document.getElementById('searchInput');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+      const emptyResetBtn = document.getElementById('emptyResetBtn');
+      const previewBannerEl = document.getElementById('previewBanner');
+      const bannerResetBtn = document.getElementById('bannerResetBtn');
+      const toastEl = document.getElementById('toast');
+
+      const openAdminBtn = document.getElementById('openAdminBtn');
+      const adminPinModal = document.getElementById('adminPinModal');
+      const closePinModalBtn = document.getElementById('closePinModalBtn');
+      const cancelPinBtn = document.getElementById('cancelPinBtn');
+      const submitPinBtn = document.getElementById('submitPinBtn');
+      const adminPinInput = document.getElementById('adminPinInput');
+      const adminPinError = document.getElementById('adminPinError');
+
+      const adminPanelModal = document.getElementById('adminPanelModal');
+      const closeAdminPanelBtn = document.getElementById('closeAdminPanelBtn');
+      const adminProductSelect = document.getElementById('adminProductSelect');
+      const adminNamaInput = document.getElementById('adminNamaInput');
+      const adminHargaInput = document.getElementById('adminHargaInput');
+      const adminKategoriInput = document.getElementById('adminKategoriInput');
+      const adminMaterialInput = document.getElementById('adminMaterialInput');
+      const adminStatusSelect = document.getElementById('adminStatusSelect');
+      const adminFotoInput = document.getElementById('adminFotoInput');
+      const adminFotoColorTarget = document.getElementById('adminFotoColorTarget');
+      const adminFotoColorUrlInput = document.getElementById('adminFotoColorUrlInput');
+      const adminSetColorFotoBtn = document.getElementById('adminSetColorFotoBtn');
+      const adminRemoveColorFotoBtn = document.getElementById('adminRemoveColorFotoBtn');
+      const adminFotoCountBadge = document.getElementById('adminFotoCountBadge');
+      const adminFotoPreviewLabel = document.getElementById('adminFotoPreviewLabel');
+      const adminConvertDriveBtn = document.getElementById('adminConvertDriveBtn');
+      const adminLocalFileInput = document.getElementById('adminLocalFileInput');
+      const adminLocalFileWarning = document.getElementById('adminLocalFileWarning');
+      const adminWarnaInput = document.getElementById('adminWarnaInput');
+      const adminFotoPreview = document.getElementById('adminFotoPreview');
+      const adminWarnaHabisGrid = document.getElementById('adminWarnaHabisGrid');
+      const adminClearHabisBtn = document.getElementById('adminClearHabisBtn');
+      const adminApplyTempBtn = document.getElementById('adminApplyTempBtn');
+      const adminCopyTsvBtn = document.getElementById('adminCopyTsvBtn');
+      const adminResetLiveBtn = document.getElementById('adminResetLiveBtn');
+
+      const adminPinStatusBadge = document.getElementById('adminPinStatusBadge');
+      const adminOldPinInput = document.getElementById('adminOldPinInput');
+      const adminNewPinInput = document.getElementById('adminNewPinInput');
+      const adminConfirmPinInput = document.getElementById('adminConfirmPinInput');
+      const adminPinChangeFeedback = document.getElementById('adminPinChangeFeedback');
+      const adminSavePinBtn = document.getElementById('adminSavePinBtn');
+      const adminResetPinBtn = document.getElementById('adminResetPinBtn');
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.remove('opacity-0', '-translate-y-2');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('opacity-0', '-translate-y-2');
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+        }, 2500);
+      }
+
+      function copyTextToClipboard(text) {
+        try {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.left = '-9999px';
+          document.body.appendChild(textarea);
+          textarea.select();
+          const copied = document.execCommand('copy');
+          document.body.removeChild(textarea);
+          return copied;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function getActiveAdminPin() {
+        try {
+          const saved = window.localStorage.getItem(ADMIN_PIN_STORAGE_KEY);
+          if (saved && String(saved).trim().length >= 4) {
+            return String(saved).trim();
+          }
+        } catch (err) {
+          // Fallback ke default
+        }
+        return DEFAULT_ADMIN_PIN;
+      }
+
+      function saveCustomAdminPin(newPin) {
+        try {
+          window.localStorage.setItem(ADMIN_PIN_STORAGE_KEY, String(newPin).trim());
+          return true;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function resetCustomAdminPin() {
+        try {
+          window.localStorage.removeItem(ADMIN_PIN_STORAGE_KEY);
+          return true;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function updatePinStatusBadge() {
+        const isCustom = getActiveAdminPin() !== DEFAULT_ADMIN_PIN;
+        adminPinStatusBadge.textContent = isCustom ? 'Kustom (Perangkat Ini)' : 'Default';
+        adminPinStatusBadge.className = isCustom
+          ? 'uniform-label px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 shrink-0'
+          : 'uniform-label px-2.5 py-1 rounded-full bg-[#111b36] border border-[#1e293b] text-slate-200 shrink-0';
+      }
+
+      function setPinFeedback(message, isError) {
+        adminPinChangeFeedback.textContent = message;
+        adminPinChangeFeedback.className = isError
+          ? 'uniform-label rounded-[10px] px-3 py-2 bg-rose-500/15 border border-rose-400/40 text-rose-200'
+          : 'uniform-label rounded-[10px] px-3 py-2 bg-emerald-500/15 border border-emerald-400/40 text-emerald-200';
+      }
+
+      function clearPinChangeForm() {
+        adminOldPinInput.value = '';
+        adminNewPinInput.value = '';
+        adminConfirmPinInput.value = '';
+        adminPinChangeFeedback.className = 'hidden uniform-label rounded-[10px] px-3 py-2';
+        adminPinChangeFeedback.textContent = '';
+        updatePinStatusBadge();
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getColorHex(colorName) {
+        return COLOR_MAP[colorName] || '#94a3b8';
+      }
+
+      function splitColorList(rawValue) {
+        if (Array.isArray(rawValue)) return rawValue.map((w) => String(w).trim()).filter(Boolean);
+        const str = String(rawValue || '').trim();
+        if (!str) return [];
+        const delimiter = str.includes(';') ? ';' : str.includes('|') ? '|' : ',';
+        return str.split(delimiter).map((w) => w.trim()).filter(Boolean);
+      }
+
+      function isLocalImageUrl(url) {
+        return /^(blob:|data:image\/)/i.test(String(url || '').trim());
+      }
+
+      function convertGoogleDriveToDirectUrl(rawUrl) {
+        const trimmed = String(rawUrl || '').trim();
+        if (!trimmed) return '';
+        const fileMatch = trimmed.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+        if (fileMatch && fileMatch[1]) {
+          return `https://drive.google.com/uc?export=view&id=${fileMatch[1]}`;
+        }
+        const idMatch = trimmed.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+        if (trimmed.includes('drive.google.com') && idMatch && idMatch[1]) {
+          return `https://drive.google.com/uc?export=view&id=${idMatch[1]}`;
+        }
+        return trimmed;
+      }
+
+      function parseFotoUrlMap(rawFotoUrl) {
+        const map = {};
+        const text = String(rawFotoUrl || '').trim();
+        if (!text) return map;
+
+        const parts = text.split(';').map((s) => s.trim()).filter(Boolean);
+        parts.forEach((part) => {
+          const eqIdx = part.indexOf('=');
+          if (eqIdx > 0) {
+            const key = part.slice(0, eqIdx).trim();
+            const val = part.slice(eqIdx + 1).trim();
+            if (key && val && !/^https?:/i.test(key) && !/^blob:/i.test(key) && !/^data:/i.test(key)) {
+              map[key] = convertGoogleDriveToDirectUrl(val);
+              return;
+            }
+          }
+          if (!map['Default']) {
+            map['Default'] = convertGoogleDriveToDirectUrl(part);
+          }
+        });
+
+        return map;
+      }
+
+      function serializeFotoUrlMap(mapObj, excludeLocal) {
+        const entries = Object.entries(mapObj || {}).filter(([k, v]) => {
+          const cleanKey = String(k || '').trim();
+          const cleanVal = String(v || '').trim();
+          if (!cleanKey || !cleanVal) return false;
+          if (excludeLocal && isLocalImageUrl(cleanVal)) return false;
+          return true;
+        });
+
+        if (entries.length === 0) return '';
+        if (entries.length === 1 && entries[0][0].toLowerCase() === 'default') {
+          return entries[0][1];
+        }
+        return entries.map(([k, v]) => `${k}=${v}`).join('; ');
+      }
+
+      function getFotoUrlForColor(product, colorName) {
+        const map = parseFotoUrlMap(product && product.foto_url);
+        const target = String(colorName || '').trim().toLowerCase();
+
+        for (const [k, v] of Object.entries(map)) {
+          if (k.toLowerCase() === target && v) return v;
+        }
+        for (const [k, v] of Object.entries(map)) {
+          if (k.toLowerCase() === 'default' && v) return v;
+        }
+        return '';
+      }
+
+      function mapCategoryToFilter(kategoriRaw) {
+        const k = String(kategoriRaw || '').trim().toLowerCase();
+        if (k.includes('kabin')) return 'kabin';
+        if (k.includes('sedang')) return 'sedang';
+        if (k.includes('besar')) return 'besar';
+        if (k.includes('sarung') || k.includes('pelindung')) return 'pelindung';
+        return 'all';
+      }
+
+      function getProductDescription(filterKey) {
+        if (filterKey === 'kabin') return 'Ukuran ringkas masuk kabin pesawat & perjalanan singkat.';
+        if (filterKey === 'sedang') return 'Ukuran tanggung praktis untuk dinas atau liburan 3–4 hari.';
+        if (filterKey === 'besar') return 'Kapasitas luas ideal untuk perjalanan jauh atau keluarga.';
+        if (filterKey === 'pelindung') return 'Melindungi koper dari goresan, debu, dan cipratan air.';
+        return 'Desain modern, kuat, dan nyaman untuk perjalanan Anda.';
+      }
+
+      function extractSizeLabel(nama, filterKey) {
+        if (filterKey === 'pelindung') return 'Sarung';
+        const match = String(nama || '').match(/\b(18|20|22|24|28)\b/);
+        return match ? `${match[1]}"` : '';
+      }
+
+      function formatRupiah(value) {
+        const num = Number(String(value || '').replace(/[^\d]/g, ''));
+        if (!Number.isFinite(num) || num <= 0) return String(value || 'Hubungi WA');
+        return 'Rp ' + num.toLocaleString('id-ID');
+      }
+
+      function isColorOutOfStock(product, colorName) {
+        if (/habis|kosong|out/i.test(product.status_stok)) return true;
+        const target = String(colorName || '').trim().toLowerCase();
+        return product.warna_habis_lower.includes(target);
+      }
+
+      function parseCSV(csvText) {
+        const rows = [];
+        let row = [];
+        let field = '';
+        let inQuotes = false;
+
+        for (let i = 0; i < csvText.length; i++) {
+          const char = csvText[i];
+          const nextChar = csvText[i + 1];
+
+          if (char === '"') {
+            if (inQuotes && nextChar === '"') {
+              field += '"';
+              i++;
+            } else {
+              inQuotes = !inQuotes;
+            }
+          } else if (char === ',' && !inQuotes) {
+            row.push(field.trim());
+            field = '';
+          } else if ((char === '\r' || char === '\n') && !inQuotes) {
+            if (char === '\r' && nextChar === '\n') i++;
+            row.push(field.trim());
+            if (row.some((cell) => cell !== '')) rows.push(row);
+            row = [];
+            field = '';
+          } else {
+            field += char;
+          }
+        }
+
+        if (field.length > 0 || row.length > 0) {
+          row.push(field.trim());
+          if (row.some((cell) => cell !== '')) rows.push(row);
+        }
+
+        if (rows.length < 2) return [];
+        const headers = rows[0].map((h) => h.trim().toLowerCase());
+        return rows.slice(1).map((cols) => {
+          const obj = {};
+          headers.forEach((h, idx) => {
+            obj[h] = cols[idx] !== undefined ? cols[idx].trim() : '';
+          });
+          return obj;
+        });
+      }
+
+      function normalizeProduct(raw, index) {
+        const id = raw.id || `produk-${index + 1}`;
+        const nama = raw.nama || 'Produk Koper';
+        const kategori = raw.kategori || '';
+        const filterKey = mapCategoryToFilter(kategori);
+        const material = raw.material || 'Fiber';
+        const harga = raw.harga || 0;
+        const status_stok = raw.status_stok || 'Ready Stok';
+        const foto_url = raw.foto_url || '';
+
+        let warnaList = splitColorList(raw.warna);
+        if (warnaList.length === 0) {
+          warnaList = filterKey === 'pelindung' ? ['Transparan'] : ALL_18_COLORS;
+        }
+
+        const warnaHabisList = splitColorList(raw.warna_habis);
+        return {
+          id,
+          nama,
+          kategori,
+          filterKey,
+          material,
+          harga,
+          status_stok,
+          warna: warnaList,
+          warna_habis: warnaHabisList,
+          warna_habis_lower: warnaHabisList.map((w) => w.toLowerCase()),
+          foto_url,
+          sizeLabel: extractSizeLabel(nama, filterKey),
+          deskripsi: getProductDescription(filterKey),
+        };
+      }
+
+      function initSelectedColors(list) {
+        list.forEach((p) => {
+          if (!selectedColors[p.id] || !p.warna.includes(selectedColors[p.id])) {
+            selectedColors[p.id] = p.warna[0];
+          }
+        });
+      }
+
+      function renderIllustrationSVG(product, colorName) {
+        const hex = getColorHex(colorName);
+        if (product.filterKey === 'pelindung') {
+          return `
+            <svg class="w-28 h-32 mx-auto" viewBox="0 0 120 136" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="38" y="8" width="44" height="16" rx="6" stroke="#1e293b" stroke-width="6" fill="#e2e8f0"/>
+              <rect x="24" y="22" width="72" height="92" rx="18" fill="#e0f2fe" fill-opacity="0.7" stroke="#0284c7" stroke-width="4" stroke-dasharray="6 4"/>
+              <rect x="34" y="54" width="52" height="28" rx="8" fill="#f59e0b"/>
+              <text x="60" y="73" text-anchor="middle" fill="#0b1120" font-size="14" font-weight="900">${escapeHtml(product.sizeLabel)}</text>
+              <circle cx="38" cy="121" r="7" fill="#334155"/>
+              <circle cx="82" cy="121" r="7" fill="#334155"/>
+            </svg>
+          `;
+        }
+
+        return `
+          <svg class="w-28 h-32 mx-auto transition-all duration-200" viewBox="0 0 120 136" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="44" y="6" width="32" height="10" rx="4" fill="#334155"/>
+            <path d="M48 16V24M72 16V24" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+            <rect x="24" y="22" width="72" height="92" rx="18" fill="${hex}" stroke="#0f172a" stroke-width="5"/>
+            <line x1="43" y1="30" x2="43" y2="106" stroke="#0f172a" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+            <line x1="77" y1="30" x2="77" y2="106" stroke="#0f172a" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+            <rect x="34" y="53" width="52" height="30" rx="8" fill="#f59e0b" stroke="#0f172a" stroke-width="2.5"/>
+            <text x="60" y="73" text-anchor="middle" fill="#0b1120" font-size="16" font-weight="900">${escapeHtml(product.sizeLabel)}</text>
+            <circle cx="38" cy="121" r="7.5" fill="#1e293b"/>
+            <circle cx="38" cy="121" r="3" fill="#64748b"/>
+            <circle cx="82" cy="121" r="7.5" fill="#1e293b"/>
+            <circle cx="82" cy="121" r="3" fill="#64748b"/>
+          </svg>
+        `;
+      }
+
+      function buildWhatsAppUrl(product, colorName) {
+        const ukuranText = product.sizeLabel || product.kategori;
+        const message = [
+          'Halo Alif Koper Banjarbaru, saya ingin pesan:',
+          `• Produk: ${product.nama}`,
+          `• Material: ${product.material}`,
+          `• Ukuran: ${ukuranText}`,
+          `• Warna: ${colorName}`,
+          `• Harga: ${formatRupiah(product.harga)}`,
+          'Mohon info ketersediaan stoknya.',
+        ].join('\n');
+        return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      }
+
+      function renderCatalog() {
+        const q = searchQuery.trim().toLowerCase();
+
+        const filtered = products.filter((product) => {
+          const matchesFilter = activeFilter === 'all' || product.filterKey === activeFilter;
+          const colorsText = product.warna.join(' ');
+          const haystack = `${product.nama} ${product.kategori} ${product.material} ${product.sizeLabel} ${colorsText}`.toLowerCase();
+          const matchesSearch = !q || haystack.includes(q);
+          return matchesFilter && matchesSearch;
+        });
+
+        clearSearchBtn.classList.toggle('hidden', !searchQuery);
+        const hasActiveFilter = activeFilter !== 'all' || Boolean(q);
+        resetFiltersBtn.classList.toggle('hidden', !hasActiveFilter);
+
+        resultCountEl.textContent = hasActiveFilter
+          ? `Menampilkan ${filtered.length} dari ${products.length} produk`
+          : `Menampilkan semua produk (${filtered.length})`;
+
+        if (filtered.length === 0) {
+          catalogListEl.innerHTML = '';
+          emptyStateEl.classList.remove('hidden');
+          return;
+        }
+
+        emptyStateEl.classList.add('hidden');
+
+        catalogListEl.innerHTML = filtered
+          .map((product) => {
+            const currentColor = selectedColors[product.id] || product.warna[0];
+            const isSelectedOut = isColorOutOfStock(product, currentColor);
+            const waUrl = buildWhatsAppUrl(product, currentColor);
+
+            const statusBadgeClass = isSelectedOut ? 'bg-rose-100 text-rose-700' : 'bg-emerald-100 text-emerald-700';
+            const statusDotClass = isSelectedOut ? 'bg-rose-500' : 'bg-[#10b981]';
+            const statusBadgeLabel = isSelectedOut ? 'Habis' : 'Ready Stok';
+
+            const svgHtml = renderIllustrationSVG(product, currentColor);
+            const activeFotoUrl = getFotoUrlForColor(product, currentColor);
+            const previewHtml = activeFotoUrl
+              ? `
+                <div class="w-full flex items-center justify-center">
+                  <img
+                    src="${escapeHtml(activeFotoUrl)}"
+                    alt="${escapeHtml(product.nama)} - ${escapeHtml(currentColor)}"
+                    class="w-40 h-40 object-contain rounded-xl product-img"
+                    loading="lazy"
+                  />
+                  <div class="hidden fallback-svg">${svgHtml}</div>
+                </div>
+              `
+              : svgHtml;
+
+            const colorChipsHtml = `
+              <div class="mt-4">
+                <div class="flex items-center justify-between uniform-label mb-2">
+                  <div class="text-slate-700">
+                    Warna terpilih: <strong class="text-[#111b36] font-bold">${escapeHtml(currentColor)}</strong>
+                  </div>
+                  <div class="inline-flex items-center gap-1.5 text-slate-500">
+                    <span class="w-3 h-3 rounded-full inline-block border border-black/10" style="background:${getColorHex(currentColor)}"></span>
+                    <span>${product.warna.length} warna</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                  ${product.warna
+                    .map((colorName) => {
+                      const isActive = colorName === currentColor;
+                      const isChipOut = isColorOutOfStock(product, colorName);
+                      let chipStyle = '';
+
+                      if (isActive && isChipOut) {
+                        chipStyle = 'bg-slate-600 text-white border-slate-600 shadow-sm';
+                      } else if (isActive) {
+                        chipStyle = 'bg-[#0b1120] text-white border-[#0b1120] shadow-sm';
+                      } else if (isChipOut) {
+                        chipStyle = 'bg-slate-100 text-slate-400 border-slate-200 line-through decoration-rose-400/80 hover:border-slate-300';
+                      } else {
+                        chipStyle = 'bg-white text-slate-700 border-slate-200 hover:border-slate-400';
+                      }
+
+                      return `
+                        <button
+                          type="button"
+                          data-product-id="${escapeHtml(product.id)}"
+                          data-color-name="${escapeHtml(colorName)}"
+                          title="${isChipOut ? escapeHtml(colorName) + ' (Habis)' : escapeHtml(colorName) + ' (Ready Stok)'}"
+                          class="color-chip uniform-chip inline-flex items-center gap-2 rounded-full border transition cursor-pointer ${chipStyle}"
+                        >
+                          <span class="w-3 h-3 rounded-full shrink-0 border border-black/15 ${isChipOut ? 'opacity-50' : ''}" style="background:${getColorHex(colorName)}"></span>
+                          <span>${escapeHtml(colorName)}</span>
+                        </button>
+                      `;
+                    })
+                    .join('')}
+                </div>
+              </div>
+            `;
+
+            const actionButtonHtml = isSelectedOut
+              ? `
+                <button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  class="uniform-btn w-full px-5 bg-slate-200 text-slate-500 border border-slate-300 flex items-center justify-center gap-2 cursor-not-allowed select-none"
+                >
+                  <span>Stok Habis</span>
+                </button>
+              `
+              : `
+                <a
+                  href="${waUrl}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="uniform-btn w-full px-5 bg-[#10b981] hover:bg-emerald-400 active:scale-[0.99] text-white flex items-center justify-center gap-2.5 transition"
+                >
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.46-8.42z"/>
+                  </svg>
+                  <span>Pesan via WhatsApp</span>
+                </a>
+              `;
+
+            return `
+              <article class="uniform-card bg-white border border-slate-200 shadow-sm h-full flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-4">
+                  <div class="uniform-preview bg-[#f4f6fa] border border-slate-200/70 p-4 relative flex items-center justify-center">
+                    <span class="uniform-label absolute top-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full ${statusBadgeClass}">
+                      <span class="w-2 h-2 rounded-full ${statusDotClass}"></span>
+                      ${escapeHtml(statusBadgeLabel)}
+                    </span>
+
+                    <span class="uniform-label absolute top-3 right-3 px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-700 uppercase tracking-wider">
+                      ${escapeHtml(product.material)}
+                    </span>
+
+                    ${previewHtml}
+                  </div>
+
+                  <div>
+                    <h3 class="uniform-h3 text-[#111b36] tracking-tight">${escapeHtml(product.nama)}</h3>
+                    <div class="mt-1 uniform-price">${formatRupiah(product.harga)}</div>
+                    <p class="mt-1 uniform-label font-normal text-slate-500">${escapeHtml(product.deskripsi)}</p>
+                    ${colorChipsHtml}
+                  </div>
+                </div>
+
+                ${actionButtonHtml}
+              </article>
+            `;
+          })
+          .join('');
+
+        catalogListEl.querySelectorAll('.product-img').forEach((img) => {
+          img.addEventListener('error', () => {
+            img.classList.add('hidden');
+            const fallback = img.nextElementSibling;
+            if (fallback && fallback.classList.contains('fallback-svg')) {
+              fallback.classList.remove('hidden');
+            }
+          });
+        });
+      }
+
+      async function loadProducts() {
+        previewBannerEl.classList.add('hidden');
+        products = FALLBACK_PRODUCTS.map(normalizeProduct);
+        initSelectedColors(products);
+        renderCatalog();
+
+        if (!SHEET_CSV_URL || !SHEET_CSV_URL.trim()) return;
+
+        try {
+          const sep = SHEET_CSV_URL.includes('?') ? '&' : '?';
+          const liveUrl = `${SHEET_CSV_URL.trim()}${sep}_cb=${Date.now()}`;
+          const response = await fetch(liveUrl, { cache: 'no-store' });
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          const csvText = await response.text();
+          const parsedRows = parseCSV(csvText);
+
+          if (parsedRows.length > 0) {
+            products = parsedRows.map(normalizeProduct);
+            initSelectedColors(products);
+            renderCatalog();
+          }
+        } catch (err) {
+          console.warn('Gagal memuat Google Sheet live CSV, menggunakan FALLBACK_PRODUCTS:', err);
+        }
+      }
+
+      catalogListEl.addEventListener('click', (e) => {
+        const chip = e.target.closest('.color-chip');
+        if (!chip) return;
+        const productId = chip.getAttribute('data-product-id');
+        const colorName = chip.getAttribute('data-color-name');
+        if (!productId || !colorName) return;
+        selectedColors[productId] = colorName;
+        renderCatalog();
+      });
+
+      document.querySelectorAll('.filter-chip').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          document.querySelectorAll('.filter-chip').forEach((el) => {
+            const isSelected = el === btn;
+            el.className = `filter-chip uniform-chip rounded-full whitespace-nowrap border transition cursor-pointer ${
+              isSelected
+                ? 'bg-[#0b1120] text-white border-[#0b1120]'
+                : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300'
+            }`;
+          });
+          renderCatalog();
+        });
+      });
+
+      searchInputEl.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderCatalog();
+      });
+
+      function resetAllFilters() {
+        activeFilter = 'all';
+        searchQuery = '';
+        searchInputEl.value = '';
+        document.querySelectorAll('.filter-chip').forEach((el) => {
+          const isAll = el.getAttribute('data-filter') === 'all';
+          el.className = `filter-chip uniform-chip rounded-full whitespace-nowrap border transition cursor-pointer ${
+            isAll
+              ? 'bg-[#0b1120] text-white border-[#0b1120]'
+              : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300'
+          }`;
+        });
+        renderCatalog();
+      }
+
+      clearSearchBtn.addEventListener('click', () => {
+        searchQuery = '';
+        searchInputEl.value = '';
+        renderCatalog();
+      });
+
+      resetFiltersBtn.addEventListener('click', resetAllFilters);
+      emptyResetBtn.addEventListener('click', resetAllFilters);
+
+      const copyAddressBtn = document.getElementById('copyAddressBtn');
+      const copyAddressText = document.getElementById('copyAddressText');
+      const storeAddressText = document.getElementById('storeAddress').textContent.trim();
+
+      copyAddressBtn.addEventListener('click', () => {
+        copyTextToClipboard(storeAddressText);
+        copyAddressText.textContent = 'Alamat Tersalin ✓';
+        showToast('Alamat berhasil disalin!');
+        setTimeout(() => {
+          copyAddressText.textContent = 'Salin Alamat';
+        }, 2400);
+      });
+
+      function openPinModal() {
+        adminPinInput.value = '';
+        adminPinError.classList.add('hidden');
+        adminPinModal.classList.remove('hidden');
+        setTimeout(() => adminPinInput.focus(), 50);
+      }
+
+      function closePinModal() {
+        adminPinModal.classList.add('hidden');
+      }
+
+      function populateAdminProductSelect(selectedId) {
+        adminProductSelect.innerHTML = products
+          .map((p) => `<option value="${escapeHtml(p.id)}" ${p.id === selectedId ? 'selected' : ''}>${escapeHtml(p.id)} — ${escapeHtml(p.nama)}</option>`)
+          .join('');
+      }
+
+      function populateAdminFotoColorTarget(colorList, keepValue) {
+        const options = ['Default', ...colorList.filter((c) => c.toLowerCase() !== 'default')];
+        adminFotoColorTarget.innerHTML = options
+          .map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c === 'Default' ? 'Default (Semua Warna)' : c)}</option>`)
+          .join('');
+        if (keepValue && options.includes(keepValue)) {
+          adminFotoColorTarget.value = keepValue;
+        }
+      }
+
+      function updateAdminFotoCountBadge() {
+        const map = parseFotoUrlMap(adminFotoInput.value);
+        const count = Object.keys(map).length;
+        adminFotoCountBadge.textContent = `${count} foto`;
+        const hasLocal = Object.values(map).some((v) => isLocalImageUrl(v));
+        adminLocalFileWarning.classList.toggle('hidden', !hasLocal);
+      }
+
+      function syncAdminColorUrlInputFromMap() {
+        const target = adminFotoColorTarget.value || 'Default';
+        const map = parseFotoUrlMap(adminFotoInput.value);
+        let foundUrl = '';
+        for (const [k, v] of Object.entries(map)) {
+          if (k.toLowerCase() === target.toLowerCase()) {
+            foundUrl = v;
+            break;
+          }
+        }
+        adminFotoColorUrlInput.value = foundUrl;
+      }
+
+      function renderAdminFotoPreview(product, rawFotoUrl, targetColor) {
+        const colorName = targetColor && targetColor !== 'Default' ? targetColor : (product.warna[0] || 'Hitam');
+        const tempProduct = { ...product, foto_url: rawFotoUrl };
+        const cleanUrl = getFotoUrlForColor(tempProduct, colorName);
+        const fallbackSvg = renderIllustrationSVG(product, colorName);
+
+        updateAdminFotoCountBadge();
+
+        if (!cleanUrl) {
+          adminFotoPreview.innerHTML = `<div class="w-16 h-16 flex items-center justify-center">${fallbackSvg}</div>`;
+          adminFotoPreviewLabel.textContent = `Warna "${colorName}" belum punya foto → memakai ilustrasi koper berwarna.`;
+          return;
+        }
+
+        adminFotoPreviewLabel.textContent = `Menampilkan foto untuk warna "${colorName}".`;
+        adminFotoPreview.innerHTML = `<img src="${escapeHtml(cleanUrl)}" alt="Preview" class="w-full h-full object-contain" id="adminPreviewImg" />`;
+        const imgEl = document.getElementById('adminPreviewImg');
+        if (imgEl) {
+          imgEl.addEventListener('error', () => {
+            adminFotoPreview.innerHTML = `<div class="w-16 h-16 flex items-center justify-center">${fallbackSvg}</div>`;
+            adminFotoPreviewLabel.textContent = `Foto warna "${colorName}" gagal dimuat → fallback ke ilustrasi koper.`;
+          });
+        }
+      }
+
+      function rebuildAdminHabisChecklist(product, colorList, checkedLowerList) {
+        const baseColors = colorList.length > 0 ? colorList : (product.filterKey === 'pelindung' ? ['Transparan'] : ALL_18_COLORS);
+        adminWarnaHabisGrid.innerHTML = baseColors
+          .map((colorName) => {
+            const isChecked = checkedLowerList.includes(colorName.toLowerCase());
+            return `
+              <label class="flex items-center gap-2 px-3 py-2 rounded-[10px] border border-slate-200 bg-white hover:border-amber-400 cursor-pointer uniform-label text-slate-700">
+                <input
+                  type="checkbox"
+                  value="${escapeHtml(colorName)}"
+                  class="admin-habis-cb rounded border-slate-300 text-rose-600 focus:ring-rose-500"
+                  ${isChecked ? 'checked' : ''}
+                />
+                <span class="w-3 h-3 rounded-full shrink-0 border border-black/15" style="background:${getColorHex(colorName)}"></span>
+                <span class="truncate">${escapeHtml(colorName)}</span>
+              </label>
+            `;
+          })
+          .join('');
+      }
+
+      function loadAdminProductForm(productId) {
+        const product = products.find((p) => p.id === productId) || products[0];
+        if (!product) return;
+
+        adminNamaInput.value = product.nama;
+        adminHargaInput.value = Number(String(product.harga || 0).replace(/[^\d]/g, '')) || 0;
+        adminKategoriInput.value = product.kategori || '';
+        adminMaterialInput.value = product.material || '';
+        adminStatusSelect.value = /habis|kosong|out/i.test(product.status_stok) ? 'Habis' : 'Ready Stok';
+        adminFotoInput.value = product.foto_url || '';
+        adminWarnaInput.value = (product.warna || []).join('; ');
+
+        populateAdminFotoColorTarget(product.warna || [], 'Default');
+        syncAdminColorUrlInputFromMap();
+        renderAdminFotoPreview(product, adminFotoInput.value, adminFotoColorTarget.value);
+        rebuildAdminHabisChecklist(product, product.warna || [], product.warna_habis_lower || []);
+      }
+
+      function openAdminPanel() {
+        const initialId = products[0] ? products[0].id : '';
+        populateAdminProductSelect(initialId);
+        loadAdminProductForm(initialId);
+        clearPinChangeForm();
+        adminPanelModal.classList.remove('hidden');
+      }
+
+      function closeAdminPanel() {
+        adminPanelModal.classList.add('hidden');
+      }
+
+      function getAdminFormSnapshot() {
+        const productId = adminProductSelect.value;
+        const original = products.find((p) => p.id === productId);
+        if (!original) return null;
+
+        const warnaList = splitColorList(adminWarnaInput.value);
+        const finalColors = warnaList.length > 0 ? warnaList : original.warna;
+        const kategori = adminKategoriInput.value.trim() || original.kategori;
+        const material = adminMaterialInput.value.trim() || original.material;
+        const warnaHabisArr = Array.from(adminWarnaHabisGrid.querySelectorAll('.admin-habis-cb:checked')).map((cb) => cb.value);
+
+        return {
+          original,
+          nama: adminNamaInput.value.trim() || original.nama,
+          harga: Number(String(adminHargaInput.value || 0).replace(/[^\d]/g, '')) || 0,
+          kategori,
+          filterKey: mapCategoryToFilter(kategori),
+          material,
+          status_stok: adminStatusSelect.value || 'Ready Stok',
+          foto_url: adminFotoInput.value.trim(),
+          warna: finalColors,
+          warna_habis: warnaHabisArr,
+        };
+      }
+
+      function handleResetToLive() {
+        if (localPreviewObjectUrl) {
+          URL.revokeObjectURL(localPreviewObjectUrl);
+          localPreviewObjectUrl = '';
+        }
+        closeAdminPanel();
+        loadProducts();
+        showToast('Katalog dikembalikan ke data Google Sheet.');
+      }
+
+      openAdminBtn.addEventListener('click', openPinModal);
+      closePinModalBtn.addEventListener('click', closePinModal);
+      cancelPinBtn.addEventListener('click', closePinModal);
+
+      submitPinBtn.addEventListener('click', () => {
+        if (adminPinInput.value.trim() === getActiveAdminPin()) {
+          closePinModal();
+          openAdminPanel();
+        } else {
+          adminPinError.classList.remove('hidden');
+        }
+      });
+
+      adminPinInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') submitPinBtn.click();
+      });
+
+      closeAdminPanelBtn.addEventListener('click', closeAdminPanel);
+
+      adminProductSelect.addEventListener('change', () => {
+        loadAdminProductForm(adminProductSelect.value);
+      });
+
+      adminFotoColorTarget.addEventListener('change', () => {
+        syncAdminColorUrlInputFromMap();
+        const product = products.find((p) => p.id === adminProductSelect.value);
+        if (product) renderAdminFotoPreview(product, adminFotoInput.value, adminFotoColorTarget.value);
+      });
+
+      adminSetColorFotoBtn.addEventListener('click', () => {
+        const target = adminFotoColorTarget.value || 'Default';
+        const rawUrl = adminFotoColorUrlInput.value.trim();
+        const product = products.find((p) => p.id === adminProductSelect.value);
+        if (!product) return;
+
+        const map = parseFotoUrlMap(adminFotoInput.value);
+        if (!rawUrl) {
+          delete map[target];
+        } else {
+          map[target] = convertGoogleDriveToDirectUrl(rawUrl);
+        }
+        adminFotoInput.value = serializeFotoUrlMap(map, false);
+        syncAdminColorUrlInputFromMap();
+        renderAdminFotoPreview(product, adminFotoInput.value, target);
+        showToast(`Foto warna "${target}" diperbarui di kolom foto_url.`);
+      });
+
+      adminRemoveColorFotoBtn.addEventListener('click', () => {
+        const target = adminFotoColorTarget.value || 'Default';
+        const product = products.find((p) => p.id === adminProductSelect.value);
+        if (!product) return;
+
+        const map = parseFotoUrlMap(adminFotoInput.value);
+        for (const k of Object.keys(map)) {
+          if (k.toLowerCase() === target.toLowerCase()) delete map[k];
+        }
+        adminFotoInput.value = serializeFotoUrlMap(map, false);
+        adminFotoColorUrlInput.value = '';
+        renderAdminFotoPreview(product, adminFotoInput.value, target);
+        showToast(`Foto warna "${target}" dihapus.`);
+      });
+
+      adminFotoInput.addEventListener('input', () => {
+        syncAdminColorUrlInputFromMap();
+        const product = products.find((p) => p.id === adminProductSelect.value);
+        if (product) renderAdminFotoPreview(product, adminFotoInput.value, adminFotoColorTarget.value);
+      });
+
+      adminConvertDriveBtn.addEventListener('click', () => {
+        const converted = convertGoogleDriveToDirectUrl(adminFotoColorUrlInput.value);
+        adminFotoColorUrlInput.value = converted;
+        showToast('Tautan Google Drive dikonversi. Klik "Simpan ke Mapping Warna".');
+      });
+
+      adminLocalFileInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        if (localPreviewObjectUrl) URL.revokeObjectURL(localPreviewObjectUrl);
+        localPreviewObjectUrl = URL.createObjectURL(file);
+        const target = adminFotoColorTarget.value || 'Default';
+        adminFotoColorUrlInput.value = localPreviewObjectUrl;
+
+        const map = parseFotoUrlMap(adminFotoInput.value);
+        map[target] = localPreviewObjectUrl;
+        adminFotoInput.value = serializeFotoUrlMap(map, false);
+
+        const product = products.find((p) => p.id === adminProductSelect.value);
+        if (product) renderAdminFotoPreview(product, adminFotoInput.value, target);
+        showToast(`Pratinjau lokal warna "${target}" dimuat (sementara).`);
+      });
+
+      adminWarnaInput.addEventListener('input', () => {
+        const product = products.find((p) => p.id === adminProductSelect.value);
+        if (!product) return;
+        const parsedColors = splitColorList(adminWarnaInput.value);
+        const checkedLower = Array.from(adminWarnaHabisGrid.querySelectorAll('.admin-habis-cb:checked')).map((cb) => cb.value.toLowerCase());
+        populateAdminFotoColorTarget(parsedColors, adminFotoColorTarget.value);
+        rebuildAdminHabisChecklist(product, parsedColors, checkedLower);
+      });
+
+      adminClearHabisBtn.addEventListener('click', () => {
+        adminWarnaHabisGrid.querySelectorAll('.admin-habis-cb').forEach((cb) => {
+          cb.checked = false;
+        });
+      });
+
+      adminApplyTempBtn.addEventListener('click', () => {
+        const snap = getAdminFormSnapshot();
+        if (!snap) return;
+
+        const idx = products.findIndex((p) => p.id === snap.original.id);
+        if (idx === -1) return;
+
+        products[idx] = {
+          ...snap.original,
+          nama: snap.nama,
+          harga: snap.harga,
+          kategori: snap.kategori,
+          filterKey: snap.filterKey,
+          material: snap.material,
+          status_stok: snap.status_stok,
+          foto_url: snap.foto_url,
+          warna: snap.warna,
+          warna_habis: snap.warna_habis,
+          warna_habis_lower: snap.warna_habis.map((w) => w.toLowerCase()),
+          sizeLabel: extractSizeLabel(snap.nama, snap.filterKey),
+          deskripsi: getProductDescription(snap.filterKey),
+        };
+
+        initSelectedColors(products);
+        previewBannerEl.classList.remove('hidden');
+        populateAdminProductSelect(snap.original.id);
+        renderCatalog();
+        showToast('Pratinjau sementara diterapkan.');
+      });
+
+      adminCopyTsvBtn.addEventListener('click', () => {
+        const snap = getAdminFormSnapshot();
+        if (!snap) return;
+
+        const map = parseFotoUrlMap(snap.foto_url);
+        const hasLocal = Object.values(map).some((v) => isLocalImageUrl(v));
+        const safeFotoUrl = serializeFotoUrlMap(map, true);
+
+        const tsvRow = [
+          snap.original.id,
+          snap.nama,
+          snap.kategori,
+          snap.material,
+          String(snap.harga),
+          snap.status_stok,
+          snap.warna.join('; '),
+          safeFotoUrl,
+          snap.warna_habis.join('; '),
+        ].join('\t');
+
+        const ok = copyTextToClipboard(tsvRow);
+        if (ok) {
+          if (hasLocal) {
+            showToast('Baris TSV disalin (link lokal di foto_url otomatis dibersihkan).');
+          } else {
+            showToast('Baris TSV disalin! Siap paste ke Google Sheet kolom A–I.');
+          }
+        } else {
+          showToast('Gagal menyalin otomatis. Silakan coba lagi.');
+        }
+      });
+
+      adminSavePinBtn.addEventListener('click', () => {
+        const activePin = getActiveAdminPin();
+        const oldPin = adminOldPinInput.value.trim();
+        const newPin = adminNewPinInput.value.trim();
+        const confirmPin = adminConfirmPinInput.value.trim();
+
+        if (oldPin !== activePin) {
+          setPinFeedback('PIN lama tidak sesuai.', true);
+          return;
+        }
+        if (newPin.length < 4 || newPin.length > 6) {
+          setPinFeedback('PIN baru harus terdiri dari 4–6 digit.', true);
+          return;
+        }
+        if (newPin !== confirmPin) {
+          setPinFeedback('Konfirmasi PIN baru tidak cocok.', true);
+          return;
+        }
+
+        const saved = saveCustomAdminPin(newPin);
+        if (!saved) {
+          setPinFeedback('Gagal menyimpan PIN ke localStorage browser.', true);
+          return;
+        }
+
+        clearPinChangeForm();
+        setPinFeedback('PIN Admin berhasil diperbarui untuk browser/perangkat ini.', false);
+        showToast('PIN Admin v1.4.1 berhasil disimpan.');
+      });
+
+      adminResetPinBtn.addEventListener('click', () => {
+        const resetOk = resetCustomAdminPin();
+        clearPinChangeForm();
+        if (resetOk) {
+          setPinFeedback('PIN Admin dikembalikan ke pengaturan default.', false);
+          showToast('PIN Admin berhasil direset ke default.');
+        } else {
+          setPinFeedback('Gagal mereset PIN di localStorage.', true);
+        }
+      });
+
+      adminResetLiveBtn.addEventListener('click', handleResetToLive);
+      bannerResetBtn.addEventListener('click', handleResetToLive);
+
+      if (window.location.hash === '#admin') openPinModal();
+      window.addEventListener('hashchange', () => {
+        if (window.location.hash === '#admin') openPinModal();
+      });
+
+      loadProducts();
+    })();
+  </script>
+</body>
+</html>
